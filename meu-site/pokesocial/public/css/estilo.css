@@ -1,0 +1,170 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#ffd63d;
+    font-family:'Segoe UI',sans-serif;
+    display:flex;
+    min-height:100vh;
+}
+
+
+.menu{
+    width:340px;
+    min-height:100vh;
+    background:linear-gradient(180deg,#0058ff,#0039b6);
+    border-top-right-radius:40px;
+    border-bottom-right-radius:40px;
+    padding:30px;
+    box-shadow:0 0 30px rgba(0,0,0,.15);
+}
+
+.menu a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:600;
+    padding:15px;
+    border-radius:15px;
+    margin-bottom:12px;
+    transition:.3s;
+}
+
+.menu a:hover{
+    background:rgba(255,255,255,.15);
+}
+
+
+.conteudo{
+    flex:1;
+    padding:40px;
+    max-width:1000px;
+}
+
+.postar{
+    background:white;
+    border-radius:30px;
+    padding:25px;
+    margin-bottom:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+textarea{
+    width:100%;
+    min-height:120px;
+    border:2px solid #ececec;
+    border-radius:18px;
+    padding:15px;
+    font-size:16px;
+    resize:none;
+    outline:none;
+}
+
+.post-btn{
+    margin-top:15px;
+    background:#0058ff;
+    color:white;
+    border:none;
+    padding:15px 40px;
+    border-radius:15px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+
+.postagem{
+    background:white;
+    border-radius:30px;
+    padding:25px;
+    margin-bottom:25px;
+    display:flex;
+    gap:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+}
+
+.mini-perfil{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+.postagem h3{
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.postagem p{
+    margin-bottom:8px;
+}
+
+.curtir{
+    background:#edf3ff;
+    border:none;
+    border-radius:12px;
+    padding:10px 18px;
+    margin-top:10px;
+    cursor:pointer;
+}
+
+.curtir:hover{
+    background:#dce7ff;
+}
+
+
+
+.perfil-card{
+    background:#fff;
+    padding:30px;
+    border-radius:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    max-width:900px;
+}
+
+.perfil-foto{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:6px solid #0058ff;
+}
+
+.perfil-card input{
+    width:100%;
+    padding:15px;
+    border:2px solid #e5e5e5;
+    border-radius:15px;
+    font-size:16px;
+}
+
+.perfil-card button{
+    background:#0058ff;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:15px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+.perfil-card hr{
+    margin:25px 0;
+}
+
+.perfil-card h1{
+    margin-bottom:20px;
+}
+
+.foto-post{
+    width: 300px !important;
+    height: 300px !important;
+    object-fit: cover !important;
+    border-radius: 15px;
+    display: block;
+    margin-top: 10px;
+}
